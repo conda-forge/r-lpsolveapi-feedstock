@@ -3,7 +3,7 @@
 
 package:
   name: r-lpsolveapi
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ff5003da340bdd976b0f6d7f94729b3e24af5197086905895f5b07ee0168bd56
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/library/lpSolveAPI/libs
     - lib/R/lib/
